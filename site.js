@@ -90,3 +90,6 @@ for (const b of all('.needs button')) b.addEventListener('click', () => {
 function chooser(buttons, change) { for (const b of buttons) b.addEventListener('click', () => { for (const o of buttons) o.setAttribute('aria-pressed', o === b); change(b); }); }
 chooser(all('.pick button'), b => { const i = $('.screen img'); i.src = `img/game-${b.dataset.id}.webp`; i.alt = b.dataset.alt; $('.how').textContent = b.dataset.how; });
 chooser(all('.rail button'), b => { const i = $('.mirror img'); i.src = b.querySelector('img').src; i.alt = b.dataset.alt; });
+
+// Fetches the pictures behind the buttons ahead of time, so that a press shows them at once
+addEventListener('load', () => { for (const src of [...all('.pick button').map(b => `game-${b.dataset.id}`), ...all('.needs button').map(b => `mood-${b.dataset.mood}`)]) new Image().src = `img/${src}.webp`; });
