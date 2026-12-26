@@ -1,39 +1,101 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Axo Pet</title>
-<meta name="description" content="Axo Pet is a free virtual pet game for Google Chrome.">
-<link rel="icon" href="icon.png">
-<style>
-@font-face{font-family:"Baloo 2";src:url(baloo2.woff2);font-weight:400 800;font-display:swap}
-:root{color-scheme:light;--ink:#3d1230;--hot:#d92e62;--pink:#ffe1ea;--sea:#1b6f97}
-*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font:500 18px/1.55 "Baloo 2",system-ui,sans-serif}
-.in{max-width:1000px;margin:0 auto;padding:0 20px}h1,h2,h3{line-height:1.1;margin:0;text-wrap:balance}
-header{background:var(--sea);color:#fff;padding:48px 0 0;overflow:hidden}header .in{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:end}
-header .text{padding-bottom:52px;align-self:center}h1{font-size:clamp(46px,8vw,76px);font-weight:800}header p{font-size:21px;margin:14px 0 0;max-width:26em}
-.shot{width:100%;max-width:340px;aspect-ratio:380/406;display:block;margin:0 auto;border-radius:24px 24px 0 0;object-fit:cover;object-position:top}
-section{padding:52px 0}h2{font-size:34px;font-weight:800;margin-bottom:18px}h3{font-size:23px;font-weight:800}p{margin:0 0 12px;max-width:42em}
-.row{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.row img{width:100%;aspect-ratio:380/406;object-fit:cover;object-position:top;border-radius:18px;display:block}.row p{margin:10px 0 0}
-.pink{background:var(--pink)}.price{display:grid;grid-template-columns:1fr 1fr;gap:20px}.price div{background:#fff;border-radius:20px;padding:22px 24px}.price b{display:block;font-size:40px;line-height:1.1;font-weight:800;color:var(--hot);margin:6px 0 8px}.price p{margin:0}.pink .in>p{margin-top:18px}
-a{color:var(--hot);font-weight:700}.terms h3{margin:26px 0 6px}footer{background:var(--ink);color:#fff;padding:26px 0}footer p{margin:0}
-@media(max-width:700px){header .in,.row,.price{grid-template-columns:1fr}header .text{padding-bottom:0}.shot{max-width:280px}.row img{max-width:340px}section{padding:40px 0}}
-</style></head><body>
-<header><div class="in"><div class="text"><h1>Axo Pet</h1><p>A little water pet that lives in your browser. Feed it, play with it and watch it grow from a tiny speck into a legend.</p></div><img class="shot" src="hero.webp" alt="The pet swimming in its tank beside a small house with an Italian flag, mushrooms and a Ferris wheel"></div></header>
-<main>
-<section><div class="in"><h2>The game</h2><div class="row">
-<div><img src="games.webp" alt="The pet racing past sea tubes and collecting stars"><p>Six small games, tricks to teach and challenges that give coins.</p></div>
-<div><img src="wear.webp" alt="The pet wearing a cap, a moustache and a backpack"><p>Hats, glasses and capes to wear, and decorations to place where you like.</p></div>
-<div><img src="holiday.webp" alt="The tank dressed for Diwali with flowers and oil lamps"><p>A tank that dresses up for the holidays you choose to celebrate.</p></div></div></div></section>
-<section class="pink"><div class="in"><h2>What we sell</h2><div class="price">
-<div><h3>Country pack</h3><b>$0.99</b><p>14 tank backgrounds with landmarks, such as Italy with the Colosseum and France with the Eiffel Tower. Paid once.</p></div>
-<div><h3>Axo Plus</h3><b>$4.99</b><p>More animals, colours, tanks and items, a second tank, photos, and the country pack too. Paid once.</p></div></div>
-<p>The game itself is free. Both extras are digital and nothing is shipped. They are not subscriptions, so you are never charged again.</p>
-<p>Axo Pet is about to open in the Chrome Web Store, and the extras go on sale there with it.</p>
-<p>You buy an extra inside the Axo Pet extension for Google Chrome. The button opens a secure payment page, where you pay by card through Stripe. The extra unlocks in the game after the payment. We never see your card number.</p></div></section>
-<section class="terms"><div class="in"><h2>Refunds, terms and privacy</h2>
-<h3>Refunds</h3><p>If you are not happy with an extra, ask for a refund within 14 days of buying it and you get the full price back. The extra is then locked again. Your pet, coins and other items stay.</p>
-<h3>Cancelling</h3><p>There is nothing to cancel, because each extra is a single payment.</p>
-<h3>Terms</h3><p>Extras are sold by the maker of Axo Pet, not by Google. An extra is for your own personal use in the Axo Pet game. Coins in the game are earned by playing, and the daily wheel is free. Coins and prizes cannot be bought or exchanged for real money. If you are under 18, ask a parent or guardian before you buy.</p>
-<h3>Privacy</h3><p>Your game is saved in your own browser. The game has no ads and no tracking. If you buy an extra, the payment service handles your email address and payment details so that it can take the payment and confirm it. <a href="privacy/">Read the full privacy policy</a>.</p>
-<h3>Contact</h3><p>For help, questions or a refund, write to <a href="mailto:ajejenoa@gmail.com">ajejenoa@gmail.com</a>. For a refund, please send the email address you used to pay.</p>
-</div></section></main>
-<footer><div class="in"><p>Axo Pet, a virtual pet game for Google Chrome</p></div></footer>
+<html lang="en"><head><meta charset="utf-8"><title>Axo Pet, a little water pet for your browser</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Axo Pet is a free virtual pet game for Google Chrome. Feed a tiny speck, play with it and watch it grow into a legend.">
+<meta name="theme-color" content="#c4f4f0">
+<meta property="og:title" content="Axo Pet"><meta property="og:description" content="A free virtual pet game for Google Chrome."><meta property="og:type" content="website">
+<meta property="og:url" content="https://ajejenoa-arch.github.io/axo-pet-site/"><meta property="og:image" content="https://ajejenoa-arch.github.io/axo-pet-site/img/share.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png"><link rel="preload" href="fonts/bagel.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="img/swim.webp" as="image">
+<link rel="stylesheet" href="style.css"><script src="site.js" defer></script></head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<header class="tank">
+<svg class="scene" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true"><g fill="#fff" opacity=".2"><path d="M160 0h130L80 900H-190z"/><path d="M560 0h70L520 900H340z"/><path d="M930 0h170l-90 900H700z"/><path d="M1290 0h90l60 900h-250z"/></g><path fill="#1b96ab" opacity=".35" d="M0 700q90-90 190-50t170-60 200 70 190-50 180 60 190-90 170 70 150-40v290H0z"/><path fill="#12839a" opacity=".4" d="M0 770q120-70 240-20t230-30 220 40 250-50 230 40 270-30v180H0z"/></svg>
+<div class="top wrap"><a class="name" href="./"><img src="icon.png" alt="" width="44" height="44">Axo Pet</a><nav aria-label="Main"><a href="#games">Games</a><a href="#extras">Extras</a><a href="#help">Help</a></nav></div>
+<div class="pitch wrap"><h1>A little pet that lives in your browser</h1>
+<p class="lead">Feed Axo and it grows from a tiny speck into a legend.</p>
+<div class="act"><button class="btn" id="feed">Feed Axo</button><p>Free. Opens soon in the Chrome Web Store.</p></div></div>
+<div class="reef" aria-hidden="true"><img class="hide" src="img/decor-plant.webp" alt="" style="left:43%;bottom:44%;width:150px"><img src="img/decor-castle.webp" alt="" style="left:92%;bottom:44%;width:clamp(120px,15vw,215px)"><svg viewBox="0 0 1440 200" preserveAspectRatio="none"><path fill="#ffe6ae" d="M0 86q180-60 380-26t420 6 360-20 280 20v134H0z"/><path fill="#ffd98a" d="M0 120q260-50 520-14t480-14 440 14v94H0z"/></svg><img src="img/decor-corals.webp" alt="" style="left:80%;bottom:26%;width:clamp(90px,11vw,170px)"><img class="hide" src="img/decor-mushrooms.webp" alt="" style="left:52%;bottom:22%;width:130px"><img src="img/decor-house.webp" alt="" style="left:12%;bottom:18%;width:clamp(110px,13vw,190px)"></div>
+<div class="pet" role="img" aria-label="Axo, a pink axolotl with feathery gills"><i></i></div>
+<button class="pause" aria-pressed="false" aria-label="Pause the swimming"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="stop" d="M6 4h4v16H6zM14 4h4v16h-4z"/><path class="go" d="M7 4v16l13-8z"/></svg></button>
+<p class="quiet" id="said" role="status"></p>
+</header>
+<main id="main">
+<section class="grow"><div class="wrap">
+<div><h2>It starts as a speck</h2><p class="lead">Food and time make it grow through 100 levels, with 20 different looks on the way.</p></div>
+<div class="stage"><i></i></div>
+<div class="form"><b>Legend</b><span>Level 100</span></div>
+<div class="slide"><label for="age">Slide to see it grow</label><input type="range" id="age" min="0" max="19" value="19" aria-valuetext="Level 100, Legend"></div>
+</div></section>
+
+<section class="care dark"><div class="wrap"><h2>You can see how it feels</h2><p class="lead">A quick visit each day keeps it well. If it goes hungry for too long it can die, and you start again with a new speck.</p>
+<ul class="needs">
+<li><img src="img/mood-hungry.webp" width="650" height="420" alt="The pet with raised brows and a watering mouth"><h3 aria-live="polite">Hungry</h3><button class="btn" data-mood="excited" data-says="Full and excited">Give it food</button></li>
+<li><img src="img/mood-lonely.webp" width="650" height="420" alt="The pet with a small frown"><h3 aria-live="polite">Lonely</h3><button class="btn" data-mood="love" data-says="Loved">Stroke it</button></li>
+<li><img src="img/mood-sick.webp" width="650" height="420" alt="The pet looking pale with heavy eyes"><h3 aria-live="polite">Sick</h3><button class="btn" data-mood="happy" data-says="Happy again">Give a potion</button></li>
+</ul></div></section>
+
+<section class="visit"><div class="wrap"><h2>It can visit the page you are reading</h2><p class="lead">Press “Swim on page” in the game and your pet leaves its tank. It never reads or changes the page.</p>
+<div class="window"><div class="sheet"><div class="bar" aria-hidden="true"><u></u><u></u><u></u><span>An example page</span></div><div class="read"><h3>What is an axolotl?</h3><p>An axolotl is a salamander from the lakes near Mexico City. Most salamanders lose their gills and move onto land. An axolotl keeps its gills and stays in the water all its life.</p><p>It can also grow back a lost leg.</p></div></div><div class="pet" role="img" aria-label="The pet swimming in front of the example page"><i></i></div></div></div></section>
+
+<section class="games" id="games"><div class="wrap"><h2>Six games to earn coins</h2>
+<div class="arcade"><div class="screen"><img src="img/game-race.webp" width="760" height="600" alt="The pet swimming between purple sea tubes toward gold stars"></div>
+<div class="pick">
+<button aria-pressed="true" data-id="race" data-alt="The pet swimming between purple sea tubes toward gold stars" data-how="Swim up and down. Grab the stars and miss the reef.">Reef race</button>
+<button aria-pressed="false" data-id="catch" data-alt="Sushi and seaweed falling toward the pet" data-how="Catch the food and dodge the boots.">Snack catch</button>
+<button aria-pressed="false" data-id="pop" data-alt="Bubbles rising around the pet" data-how="Pop the bubbles. Leave the urchins.">Bubble pop</button>
+<button aria-pressed="false" data-id="pairs" data-alt="Ten shell cards, some turned over to show a key, a crown and compasses" data-how="Turn the cards and find the matching pairs.">Shell pairs</button>
+<button aria-pressed="false" data-id="echo" data-alt="Four coloured shells in a row under the pet" data-how="Watch the shells, then repeat the song.">Shell song</button>
+<button aria-pressed="false" data-id="dig" data-alt="Six small mounds of sand with red crosses" data-how="One mound glitters when you touch it. Dig there.">Treasure dig</button>
+<p class="how" role="status">Swim up and down. Grab the stars and miss the reef.</p></div></div></div></section>
+
+<section class="wear"><div class="wrap"><h2>Spend the coins on hats</h2><p class="lead">There are glasses, scarves, capes and a jetpack too. Try some on.</p>
+<div class="mirror"><img src="img/fit3.webp" width="792" height="588" alt="The pet in a Viking helmet and a moustache"></div>
+<div class="rail">
+<button aria-pressed="false" data-alt="The pet with no clothes on"><img src="img/fit0.webp" alt="" loading="lazy">Just Axo</button>
+<button aria-pressed="false" data-alt="The pet in a propeller cap, heart glasses and a backpack"><img src="img/fit1.webp" alt="" loading="lazy">Day trip</button>
+<button aria-pressed="false" data-alt="The pet in a crown, pearls and a red cape"><img src="img/fit2.webp" alt="" loading="lazy">Royal</button>
+<button aria-pressed="true" data-alt="The pet in a Viking helmet and a moustache"><img src="img/fit3.webp" alt="" loading="lazy">Viking</button>
+<button aria-pressed="false" data-alt="The pet with a unicorn horn, butterfly wings and a flower necklace"><img src="img/fit4.webp" alt="" loading="lazy">Unicorn</button>
+<button aria-pressed="false" data-alt="The pet with a snorkel, a bell collar and a jetpack"><img src="img/fit5.webp" alt="" loading="lazy">Diver</button>
+<button aria-pressed="false" data-alt="The pet in a chef hat, a monocle and a bow tie"><img src="img/fit6.webp" alt="" loading="lazy">Chef</button>
+<button aria-pressed="false" data-alt="The pet in a cowboy hat, star shades and a scarf"><img src="img/fit7.webp" alt="" loading="lazy">Cowboy</button>
+</div></div></section>
+
+<section class="days"><div class="wrap"><h2>The tank joins your holidays</h2><p class="lead">Choose the ones you celebrate. The tank dresses up when the day comes.</p></div>
+<ul class="strip" tabindex="0" aria-label="Holiday tanks">
+<li><img src="img/day-lunar.webp" width="760" height="662" loading="lazy" alt="A red tank with lanterns and blossom"><p>Lunar New Year</p></li>
+<li><img src="img/day-christmas.webp" width="760" height="662" loading="lazy" alt="A snowy tank with a tree, lights and presents"><p>Christmas</p></li>
+<li><img src="img/day-ramadan.webp" width="760" height="662" loading="lazy" alt="A night tank with a crescent moon and a glowing lantern"><p>Ramadan and Eid</p></li>
+<li><img src="img/day-diwali.webp" width="760" height="662" loading="lazy" alt="A purple tank with marigolds and oil lamps"><p>Diwali</p></li>
+<li><img src="img/day-hanukkah.webp" width="760" height="662" loading="lazy" alt="A blue tank with a menorah"><p>Hanukkah</p></li>
+<li><img src="img/day-holi.webp" width="760" height="662" loading="lazy" alt="A tank with clouds of bright colour powder"><p>Holi</p></li>
+<li><img src="img/day-halloween.webp" width="760" height="662" loading="lazy" alt="A dark tank with pumpkins, bats and a full moon"><p>Halloween</p></li>
+<li><img src="img/day-easter.webp" width="760" height="662" loading="lazy" alt="A green tank with painted eggs"><p>Easter</p></li>
+<li><img src="img/day-nowruz.webp" width="760" height="662" loading="lazy" alt="A tank with tulips and a Nowruz table"><p>Nowruz</p></li>
+<li><img src="img/day-vaisakhi.webp" width="760" height="662" loading="lazy" alt="A tank with wheat, kites and a drum"><p>Vaisakhi</p></li>
+<li><img src="img/day-vesak.webp" width="760" height="662" loading="lazy" alt="A tank with a lotus and paper lanterns under a full moon"><p>Vesak</p></li>
+<li><img src="img/day-newyear.webp" width="760" height="662" loading="lazy" alt="A tank with fireworks and a string of stars"><p>New Year</p></li>
+</ul></section>
+
+<section class="extras" id="extras"><div class="wrap"><h2>The game is free. Two extras cost money.</h2><p class="lead">Each one is a single payment, not a subscription, so you are never charged again. Both are digital and nothing is shipped.</p>
+<div class="offer"><div class="lands"><img src="img/land-france.webp" width="800" height="647" loading="lazy" alt="The Eiffel Tower in the tank"><img src="img/land-italy.webp" width="800" height="647" loading="lazy" alt="The Colosseum in the tank"><img src="img/land-japan.webp" width="800" height="647" loading="lazy" alt="Mount Fuji and a pagoda in the tank"><img src="img/land-egypt.webp" width="800" height="647" loading="lazy" alt="The pyramids in the tank"><img src="img/land-uk.webp" width="800" height="647" loading="lazy" alt="Big Ben in the tank"></div>
+<div><h3>Country pack</h3><p class="cost">$0.99<small>paid once</small></p><p>14 tank backgrounds with landmarks, such as Italy with the Colosseum and France with the Eiffel Tower.</p></div></div>
+<div class="offer plus"><div><h3>Axo Plus</h3><p class="cost">$4.99<small>paid once</small></p><p>More animals, colours, tanks and items, a second tank and photos. The country pack is included.</p></div>
+<div class="crew"><img src="img/dragon.webp" loading="lazy" alt="A green baby dragon"><img src="img/octopus.webp" loading="lazy" alt="A pink octopus"><img src="img/otter.webp" loading="lazy" alt="A brown otter"></div></div>
+<div class="pay"><p>Axo Pet is about to open in the Chrome Web Store, and the extras go on sale there with it.</p><p>You buy an extra inside the Axo Pet extension for Google Chrome. The button opens a secure payment page, where you pay by card through Stripe. The extra unlocks in the game after the payment. We never see your card number.</p></div>
+</div></section>
+
+<section class="help" id="help"><div class="wrap"><h2>Refunds, terms and privacy</h2>
+<dl class="facts">
+<div><dt>Refunds</dt><dd>If you are not happy with an extra, ask for a refund within 14 days of buying it and you get the full price back. The extra is then locked again. Your pet, coins and other items stay.</dd></div>
+<div><dt>Cancelling</dt><dd>There is nothing to cancel, because each extra is a single payment.</dd></div>
+<div><dt>Terms</dt><dd>Extras are sold by the maker of Axo Pet, not by Google. An extra is for your own personal use in the Axo Pet game. Coins in the game are earned by playing, and the daily wheel is free. Coins and prizes cannot be bought or exchanged for real money. If you are under 18, ask a parent or guardian before you buy.</dd></div>
+<div><dt>Privacy</dt><dd>Your game is saved in your own browser. The game has no ads and no tracking. If you buy an extra, the payment service handles your email address and payment details so that it can take the payment and confirm it. <a href="privacy/">Read the full privacy policy</a>.</dd></div>
+</dl>
+<div class="write"><h3>Contact</h3><a href="mailto:ajejenoa@gmail.com">ajejenoa@gmail.com</a><p>Write for help, questions or a refund. For a refund, please send the email address you used to pay.</p></div>
+</div></section>
+</main>
+<footer><div class="wrap"><div class="end"><div><h2>Axo is resting until opening day</h2><p class="lead">The game will speak English, Italian, Spanish, French, German and Portuguese.</p></div><img src="img/mood-sleepy.webp" width="650" height="420" loading="lazy" alt="The pet asleep"></div>
+<p class="base"><span>Axo Pet, a virtual pet game for Google Chrome</span><a href="#help">Refunds and terms</a><a href="privacy/">Privacy policy</a></p></div></footer>
 </body></html>
